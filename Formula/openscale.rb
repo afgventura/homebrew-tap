@@ -2,27 +2,27 @@
 class Openscale < Formula
   desc "OpenScale from your terminal: keys, models, chat, agent setup, balance"
   homepage "https://openscale.so/docs"
-  version "0.1.9"
+  version "0.1.10"
 
   on_macos do
     on_arm do
-      url "https://openscale.so/download/cli/v0.1.9/openscale_0.1.9_darwin_arm64.tar.gz"
-      sha256 "b169517bd475d27222787cedcec15b1de0d9b31b7306acb68513c35f0e7ad992"
+      url "https://openscale.so/download/cli/v0.1.10/openscale_0.1.10_darwin_arm64.tar.gz"
+      sha256 "3ecdac7e2b7e81b6af91dfe63cc7c5c25d1dc3093d0c47ec6801c24d2911759e"
     end
     on_intel do
-      url "https://openscale.so/download/cli/v0.1.9/openscale_0.1.9_darwin_amd64.tar.gz"
-      sha256 "6662caa5566b4544beaac2c4bd8beccbb9f5495b8c914a70de601ef9561876f3"
+      url "https://openscale.so/download/cli/v0.1.10/openscale_0.1.10_darwin_amd64.tar.gz"
+      sha256 "d4aa97cac58ce7eff6549ca1e77ada7c179493e72cf3574dec09b4a8eb64e22f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://openscale.so/download/cli/v0.1.9/openscale_0.1.9_linux_arm64.tar.gz"
-      sha256 "314a271cf227d36c8ffd8cb6d356f445c3ca9b5ae2fc29d11d3b523548c0bfcc"
+      url "https://openscale.so/download/cli/v0.1.10/openscale_0.1.10_linux_arm64.tar.gz"
+      sha256 "ab169dfc2771f3937dabd1b51ac047bf0a17a5c8cbc48ae846760f56b8b0fbf4"
     end
     on_intel do
-      url "https://openscale.so/download/cli/v0.1.9/openscale_0.1.9_linux_amd64.tar.gz"
-      sha256 "299b85da53e7b9a4243446aa2af1ca86c36c742239aeaf68e2b30ba527f0d748"
+      url "https://openscale.so/download/cli/v0.1.10/openscale_0.1.10_linux_amd64.tar.gz"
+      sha256 "60d25caa7471d37afd4c3a2219274283e57f32fb4d28b00312fec7c340e8180e"
     end
   end
 
